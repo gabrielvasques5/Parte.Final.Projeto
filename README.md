@@ -1,10 +1,10 @@
-# 🏆 Copa do Brasil - História dos Campeões
+#  Copa do Brasil - História dos Campeões
 
 Projeto web desenvolvido para apresentar a história, os momentos marcantes, o ranking geral e todos os campeões da **Copa do Brasil** (1989–2025), reunindo design responsivo, recursos de acessibilidade e interatividade com JavaScript puro.
 
 ---
 
-## 🎯 Funcionalidades
+##  Funcionalidades
 
 - **Linha do Tempo Histórica:** Marcos principais da competição desde a sua criação em 1989 até a atualidade.
 - **Carrossel Interativo:** Banner rotativo com controles de navegação entre slides.
@@ -20,7 +20,7 @@ Projeto web desenvolvido para apresentar a história, os momentos marcantes, o r
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **HTML5:** Estruturação semântica (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
 - **CSS3:** Estilização moderna com variáveis (`:root`), Flexbox, CSS Grid responsivo (`auto-fit` / `minmax`), pseudo-elementos (`::before` e `::after`), animações (`@keyframes`) e *Media Queries*.
