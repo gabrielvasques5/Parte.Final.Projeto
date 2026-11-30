@@ -1,8 +1,14 @@
 
 function alternarTema() {
+    document.body.classList.remove("alto-contraste"); 
     document.body.classList.toggle("dark-mode");
 }
 
+
+function alternarContraste() {
+    document.body.classList.remove("dark-mode"); 
+    document.body.classList.toggle("alto-contraste");
+}
 let zoomAtual = 100;
 
 function aumentarFonte() {
@@ -149,11 +155,11 @@ cardsCampeoes.forEach(function(card) {
             imgModal.src = "img/" + ano + ".webp";
 
             imgModal.onerror = function() {
-                // Se não encontrou .webp, tenta carregar .jpg
+                
                 if (this.src.endsWith(".webp")) {
                     this.src = "img/" + ano + ".jpg";
                 } else {
-                    // Se também não encontrou .jpg, mostra a foto da taça
+                    
                     this.onerror = null;
                     this.src = "img/taca.webp";
                 }

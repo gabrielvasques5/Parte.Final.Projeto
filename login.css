@@ -26,31 +26,51 @@ body {
     padding: 20px;
 }
 
+
 .login-box {
-
-    background-color: white;
-
+    background-color: #FFFFFF;
     width: 100%;
-    max-width: 400px;
-
-    padding: 40px;
-
-    border-radius: 10px;
-
+    max-width: 540px;       
+    padding: 50px 45px;     
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
     text-align: center;
-
 }
 
 .login-box h1 {
-    color: var(--verde);
-    margin-bottom: 20px;
+    font-size: 2.1rem;      
+    margin-bottom: 10px;
 }
 
 .login-box h2 {
-    color: var(--azul);
-    margin-bottom: 25px;
+    font-size: 1.5rem;     
+    margin-bottom: 28px;
 }
 
+.login-box label {
+    font-size: 1.05rem;     
+    margin-bottom: 8px;
+}
+
+.login-box input {
+    padding: 15px 16px;     
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+    border-radius: 8px;
+}
+
+.login-box button {
+    padding: 16px;          
+    font-size: 1.15rem;
+    border-radius: 8px;
+    margin-top: 6px;
+}
+
+.login-box a {
+    font-size: 1rem;        
+    margin-top: 22px;
+    display: inline-block;
+}
 form {
     display: flex;
     flex-direction: column;
