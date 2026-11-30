@@ -1,21 +1,28 @@
-# Segunda.Parte.Projeto.Final
-# Copa do Brasil — Segunda Parte do Projeto Final
+# 🏆 Copa do Brasil - História dos Campeões
 
-Este projeto consiste num site web com temática da **Copa do Brasil**, estruturado com páginas HTML, folhas de estilo CSS e scripts JavaScript para navegação, interação e autenticação/login.
+Projeto web desenvolvido para apresentar a história, os momentos marcantes, o ranking geral e todos os campeões da **Copa do Brasil** (1989–2025), reunindo design responsivo, recursos de acessibilidade e interatividade com JavaScript puro.
 
-## Sobre o site
+---
 
-O site reúne uma página principal (`index.html`) e uma página dedicada ao login (`login.html`), onde o utilizador encontra um formulário de acesso (`#form-login`) com campos de e-mail e senha dentro de um contentor centralizado (`login-container` e `login-box`). A interface combina estilos visuais próprios com scripts no lado do cliente para responder às ações do utilizador
+## 🎯 Funcionalidades
 
+- **Linha do Tempo Histórica:** Marcos principais da competição desde a sua criação em 1989 até a atualidade.
+- **Carrossel Interativo:** Banner rotativo com controles de navegação entre slides.
+- **Momentos Históricos:** Galeria com decisões épicas, viradas e finais marcantes do torneio.
+- **Histórico de Campeões com Busca em Tempo Real:** Filtro dinâmico por nome do clube ou ano da edição (`1989` a `2025`).
+- **Modal de Detalhes das Finais:** Janela sobreposta que exibe a foto do time campeão, os placares dos jogos de ida e volta, o resultado agregado e o critério de decisão.
+- **Ranking Geral de Títulos:** Classificação completa dos 17 clubes campeões com escudos e destaques visuais.
+- **Acessibilidade e Tema:**
+  - Botões para aumentar (`A+`) e diminuir (`A-`) o zoom da página.
+  - Alternância entre **Modo Claro e Modo Escuro** (`🌙`).
+  
+- **Formulário de Contato e Tela de Login:** Páginas com validação de campos (`required`, `type="email"`, `type="password"`) e feedback imediato ao usuário.
 
-- `index.html` — Página principal do site
-- `login.html` — Página de login com o título e cabeçalho temáticos da Copa do Brasil e formulário de entrada
-- `style.css` — Regras visuais gerais aplicadas ao site
-- `login.css` — Estilização específica da página de login e do respetivo formulário
-- `modal.css` — Estilos responsáveis pela apresentação de modais na interface
-- `script.js` — Comportamentos e interações gerais do site
-- `login.js` — Lógica associada ao formulário e ao processo de login
-- `img/` — Pasta onde ficam armazenadas as imagens utilizadas nas páginas e estilos
-## Autor
+---
 
-- **Gabriel Xavier Vasques** — Repositório: `gabrielvasques5/Segunda.Parte.Projeto.Final`
+## 🛠️ Tecnologias Utilizadas
+
+- **HTML5:** Estruturação semântica (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
+- **CSS3:** Estilização moderna com variáveis (`:root`), Flexbox, CSS Grid responsivo (`auto-fit` / `minmax`), pseudo-elementos (`::before` e `::after`), animações (`@keyframes`) e *Media Queries*.
+- **JavaScript (Vanilla JS):** Manipulação do DOM, filtragem em tempo real, controle de carrossel, modal dinâmico e tratamento de fallback de imagens (`onerror`).
+
